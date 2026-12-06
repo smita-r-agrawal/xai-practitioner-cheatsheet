@@ -9,7 +9,7 @@ A structured, no-fluff reference guide for Data Scientists and ML/AI Engineers c
 ---
 
 ## 🧭 Table of Contents
-1. [Quick Decision Matrix: Which Method Pairs With Which Model?](#️-quick-decision-matrix-which-method-pairs-with-which-model)
+1. [Quick Decision Matrix: Which Method Pairs With Which Model?](#-quick-decision-matrix-which-method-pairs-with-which-model)
 2. [Part 1: Classical & Tabular Machine Learning](#-part-1-classical--tabular-machine-learning)
    - [1A. Glass-Box (Intrinsically Interpretable) Models](#1a-glass-box-intrinsically-interpretable-models)
    - [1B. Post-Hoc Model-Agnostic & Tree Explainers](#1b-post-hoc-model-agnostic--tree-explainers)
@@ -299,7 +299,7 @@ Explanations are models too—test them before you trust them.
 - **GDPR (EU/UK):** Art. 22 limits solely automated decisions with legal or similarly significant effects; Arts. 13–15 require "meaningful information about the logic involved". In *Dun & Bradstreet Austria* ([CJEU, C-203/22](https://curia.europa.eu/jcms/upload/docs/application/pdf/2025-02/cp250022en.pdf), Feb 2025) the Court held this means explaining the procedure and principles actually applied so the person can understand and challenge the decision—handing over the algorithm is not enough, and showing how different inputs would have changed the result may be appropriate (i.e. counterfactual-style explanations).
 - **US credit (ECOA / Regulation B):** lenders must give the specific principal reasons for an adverse action, whatever model they use. *Note:* the CFPB's 2022 and 2023 circulars applying this to complex/AI models were **withdrawn in May 2025**, but the underlying statutory and Regulation B requirement still stands.
 - **Model risk management:** US banking regulators replaced SR 11-7 with **[SR 26-2](https://www.federalreserve.gov/supervisionreg/srletters/sr2602.htm) / OCC Bulletin 2026-13** (April 2026)—a more principles-based, risk-tailored framework. Together with the NIST AI RMF, it still expects documented understanding and validation of material models, including vendor models.
-
+- **APAC & Regional Frameworks (NZ, Australia & India — current operating region):** Alongside global EU/US benchmarks, regional regimes emphasize algorithmic transparency, human oversight, and lawful data governance—including New Zealand's **[Algorithm Charter for Aotearoa New Zealand](https://data.govt.nz/toolkit/data-ethics/government-algorithm-transparency-and-accountability)** (supported by the Public Service AI Framework and Privacy Act 2020), Australia's **[Guidance for AI Adoption (GfAA)](https://www.industry.gov.au/publications/voluntary-ai-safety-standard/10-guardrails)** (six essential practices evolved from the Voluntary AI Safety Standard, requiring appropriate transparency, explainability, and human oversight), and India's **Digital Personal Data Protection (DPDP) Act & Rules** (Phase 2 enforcement effective November 2026, requiring itemized user consent notices and clear purpose limitation for AI systems processing personal data).
 ---
 
 ## 📚 Foundational Books, Papers & Toolkits
